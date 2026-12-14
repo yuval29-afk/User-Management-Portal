@@ -1,0 +1,360 @@
+﻿<nav class="navbar navbar-expand-lg sticky-top bg-white">
+    <div class="container d-flex align-items-center">
+
+        <!-- Logo -->
+        <a class="navbar-brand" asp-action="HomePage">
+            <img src="~/images/logo.png"
+                 class="logo"
+                 alt="Yuval Portal Logo" />
+        </a>
+
+        <!-- Navigation -->
+        <ul class="navbar-nav flex-row ms-4">
+
+            <li class="nav-item">
+                <a class="nav-link active" asp-action="HomePage">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="About">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="Services">Services</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="Contact">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- Right Side -->
+        <div class="d-flex align-items-center ms-auto">
+
+            <a asp-action="Login"
+               class="nav-link">
+                Login
+            </a>
+
+            <a asp-action="Register"
+               class="btn btn-primary rounded-pill ms-3">
+                Sign Up
+            </a>
+
+        </div>
+
+    </div>
+</nav>
+
+<section class="hero py-5">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Left Side -->
+            <div class="col-lg-6">
+
+                <h1 class="display-5 fw-bold">Modern User Management Portal</h1>
+
+                <p class="lead">
+                    Welcome to the User Management Portal.
+                    The best website to store and manage user data.
+                </p>
+
+                <div class="d-flex gap-3">
+
+                    <a asp-action="Register"
+                       class="btn btn-primary">
+                        Get Started
+                    </a>
+
+                    <a asp-action="About"
+                       class="btn btn-outline-primary">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="col-lg-6 text-center">
+
+                <img src="~/images/hero.avif"
+                     class="img-fluid"
+                     alt="Hero Image" />
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2>Features</h2>
+
+            <p>
+                Everything you need to manage users efficiently.
+            </p>
+
+        </div>
+
+        <div class="row">
+
+            <div class="col-lg-4">
+                <div class="card shadow-sm h-100">
+
+                    <div class="card-body d-flex flex-column ">
+                        <h4 class="card-title text-center">
+                            User Management
+                        </h4>
+
+                        <p class="card-text text-center">
+
+                            Create, update and manage users with ease.
+                        </p>
+
+                        @* <a asp-action="About"
+                           class="btn btn-outline-primary mt-auto">
+                            Learn More
+                        </a> *@
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card shadow-sm h-100">
+
+                    <div class="card-body">
+                        <h4 class="card-title text-center">
+                            Secure Authentication
+                        </h4>
+                        <p class="card-text text-center">
+
+                            Login and registration with secure validation.
+                        </p>
+
+                        @* <a asp-action="About"
+                           class="btn btn-outline-primary">
+                            Learn More
+                        </a> *@
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card shadow-sm h-100">
+
+                    <div class="card-body">
+                        <h4 class="card-title text-center">
+                            Dashboard
+
+                        </h4>
+
+                        <p class="card-text text-center">
+
+                            Monitor and manage your application efficiently.
+                        </p>
+
+                        @* <a asp-action="About"
+                           class="btn btn-outline-primary">
+                            Learn More
+                        </a> *@
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="display-5 fw-bold mb-3">Our Impact</h2>
+
+            <p class="lead">
+                Trusted by organizations to manage thousands of users.
+            </p>
+
+        </div>
+
+        <div class="row">
+            <!-- Three statistics go here -->
+
+            <div class="col-lg-4 text-center">
+                <p class="text-primary text-center fw-bold display-5">
+
+                    10,000+
+                </p>
+
+                <h5>
+
+                    Users Managed
+                </h5>
+
+            </div>
+
+            <div class="col-lg-4 text-center">
+                <p class="text-primary text-center fw-bold display-5">
+
+                    99.99%
+                </p>
+
+                <h5>
+
+                    System Uptime
+                </h5>
+
+            </div>
+
+            <div class="col-lg-4 text-center">
+                <p class="text-primary text-center fw-bold display-5">
+                    24/7
+                </p>
+
+                <h5>
+                    Support
+                </h5>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<footer class="bg-dark text-white py-5 footer-all">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Left -->
+
+            
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                    <img src="~/images/logo.png"
+                         class="logo ms-3"
+                         alt="Footer Logo" />
+                    <div class="ms-3">
+
+                        <h4 class="mb-1">
+                            Yuval Portal
+                        </h4>
+
+                        <p class="mb-0 text-light">
+                            Never Disappoints
+                        </p>
+
+                    </div>
+                </div>
+
+
+
+                
+            </div>
+
+            <!-- Right -->
+
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="">
+
+                    <h5>Quick Links</h5><br />
+
+                    <ul class="list-unstyled mb-0">
+
+                        <li class="mb-2">
+                            <a asp-action="HomePage" class="text-white text-decoration-none">Home</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="About" class="text-white text-decoration-none">About</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="Services" class="text-white text-decoration-none">Services</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="HomePage" class="text-white text-decoration-none">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="d-flex flex-column">
+                    <h5>
+                        Contact us
+                    </h5><br />
+                    @* <h6>
+                        Address
+                    </h6>
+                    <p class="text-white fw-light" style="font-weight:100">
+                        3rd Floor, Orion Tech Hub<br/>
+                        BKC, Mumbai 400051<br/>
+                    </p> *@
+                    <h6>
+                        Phone
+                    </h6>
+                    <p>
+                        +91 98765 43210 |
+                        +91 93245 67338
+
+                    </p>
+                    <h6>
+                        Email
+                    </h6>
+                    <p>
+                        support@yuvalportal.com
+                    </p>
+
+                    
+
+                </div>
+
+                
+            
+            </div>
+
+        </div>
+
+        <p class="text-center small border-top pt-3 mt-4 mb-0">
+            © 2026 Yuval Portal All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	

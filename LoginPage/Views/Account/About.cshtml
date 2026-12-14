@@ -1,0 +1,288 @@
+﻿<nav class="navbar navbar-expand-lg sticky-top bg-white">
+    <div class="container d-flex align-items-center">
+
+        <!-- Logo -->
+        <a class="navbar-brand" asp-action="HomePage">
+            <img src="~/images/logo.png"
+                 class="logo"
+                 alt="Yuval Portal Logo" />
+        </a>
+
+        <!-- Navigation -->
+        <ul class="navbar-nav flex-row ms-4">
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="HomePage">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link active" asp-action="About">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="Services">Services</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="Contact">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- Right Side -->
+        <div class="d-flex align-items-center ms-auto">
+
+            <a asp-action="Login"
+               class="nav-link">
+                Login
+            </a>
+
+            <a asp-action="Register"
+               class="btn btn-primary rounded-pill ms-3">
+                Sign Up
+            </a>
+
+        </div>
+
+    </div>
+</nav>
+
+<section class="py-5 bg-light-subtle about-section">
+    <div class="container d-flex align-items-center">
+        <div class="ps-lg-5 me-2">
+            <h1 class="display-4 fw-bolder mb-4">
+                About Us
+            </h1>
+            <p class="lead fw-medium about-text">
+                Welcome to the Yuval Portal, your central hub for secure user management and access control. 
+                Easily manage user profiles, assign roles, and monitor system activity through a simple, 
+                intuitive dashboard designed to keep your organization efficient, secure, and organized.
+            </p>
+        </div>
+
+        @* <div class="col-lg-6">
+            <img src="~/images/about.avif"
+                 class="about-img"
+                 alt="About Image" />
+        </div> *@
+    </div>
+</section>
+
+<section class="py-5 bg-light about-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 pe-lg-5 ps-lg-5">
+                <h1 class="display-4 fw-bolder mb-4">
+                    Who We Are
+                </h1>
+                <p class="fs-6 fw-medium about-para-text">
+                    At Yuval Portal, we believe that managing users should be simple, secure, and efficient. 
+                    Our platform is designed to provide organizations with a centralized solution for handling 
+                    user accounts, roles, and permissions through an intuitive and user-friendly interface.
+                </p>
+                <p class="fs-6 fw-medium about-para-text">
+                    As businesses and institutions continue to grow, managing access to systems becomes increasingly important. 
+                    Yuval Portal streamlines these administrative tasks by offering reliable tools that help administrators 
+                    organize user information, maintain security, and improve overall productivity.
+                </p>
+                <p class="fs-6 fw-medium about-para-text">
+                    Built with modern web technologies and a focus on usability, our portal combines functionality with a clean and responsive design. 
+                    Every feature is developed with the goal of delivering a seamless experience while ensuring that user management remains both accessible and secure.
+                </p>
+                <p class="fs-6 fw-medium about-para-text">
+                    Whether you're managing a small team or a large organization, 
+                    Yuval Portal is committed to providing a dependable platform 
+                    that adapts to your needs and supports your day-to-day operations with confidence.
+                </p>
+            </div> 
+
+            <div class="col-lg-6 text-center pe-lg-5">
+                <img src="~/images/about_img.png"
+                     class="about-img img-fluid"
+                     alt="About Image" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-light-subtle about-mission">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 border-end text-center">
+                <h1 class="display-6 fw-bold pb-3">
+                    Our Mission
+                </h1>
+                <p>
+                    Our mission is to simplify user management by providing a secure, reliable, and easy-to-use platform. 
+                    We strive to help organizations manage users efficiently while ensuring accessibility, productivity, and data security.
+                </p>
+            </div>
+            <div class="col-lg-6 text-center">
+                <h1 class="display-6 fw-bold pb-3">
+                    Our Vision
+                </h1>
+                <p>
+                    Our vision is to become a trusted solution for modern user management, empowering organizations 
+                    with innovative tools that promote efficiency, security, and seamless collaboration.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <h1 class="display-5 text-center fw-bold pb-5">Why Choose Us?</h1>
+            <div class="col-lg-6">
+                <div class="card h-100 about-card">
+                    <i class="bi bi-shield-lock fs-1 text-primary mb-3"></i>
+                    <h2 class="fs-5 mb-4">
+                        Secure Authentication
+                    </h2>
+                    <p class="mb-0">
+                        Strengthen account security through reliable authentication, role-based access, and trusted user verification.
+                    </p>
+                </div>
+                <div class="card h-100 about-card">
+                    <i class="bi bi-people-fill fs-1 text-primary mb-3"></i>
+                    <h2 class="fs-5 mb-4">
+                        Easy User Management
+                    </h2>
+                    <p class="mb-0">
+                        Add, update, organize, and manage user profiles effortlessly through a clean and intuitive interface.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100 about-card">
+                    <i class="bi bi-lightning-charge-fill fs-1 text-primary mb-3"></i>
+                    <h2 class="fs-5 mb-4">
+                        Fast & Efficient
+                    </h2>
+                    <p class="mb-0">
+                        Streamline administrative tasks with responsive performance and a user-friendly experience that saves time.
+                    </p>
+                </div>
+                <div class="card h-100 about-card">
+                    <i class="bi bi-graph-up-arrow fs-1 text-primary mb-3"></i>
+                    <h2 class="fs-5 mb-4">
+                        Reliable & Scalable
+                    </h2>
+                    <p class="mb-0">
+                        Built to support organizations of all sizes with a dependable system that grows alongside your business.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-dark text-white py-5 footer-all">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Left -->
+
+            
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                    <img src="~/images/logo.png"
+                         class="logo ms-3"
+                         alt="Footer Logo" />
+                    <div class="ms-3">
+
+                        <h4 class="mb-1">
+                            Yuval Portal
+                        </h4>
+
+                        <p class="mb-0 text-light">
+                            Never Disappoints
+                        </p>
+
+                    </div>
+                </div>
+
+
+
+                
+            </div>
+
+            <!-- Right -->
+
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="">
+
+                    <h5>Quick Links</h5><br />
+
+                    <ul class="list-unstyled mb-0">
+
+                        <li class="mb-2">
+                            <a asp-action="HomePage" class="text-white text-decoration-none">Home</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="About" class="text-white text-decoration-none">About</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="" class="text-white text-decoration-none">Services</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="HomePage" class="text-white text-decoration-none">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="d-flex flex-column">
+                    <h5>
+                        Contact us
+                    </h5><br/>
+                    @* <h6>
+                        Address
+                    </h6>
+                    <p class="text-white fw-light" style="font-weight:100">
+                        3rd Floor, Orion Tech Hub<br/>
+                        BKC, Mumbai 400051<br/>
+                    </p> *@
+                    <h6>
+                        Phone
+                    </h6>
+                    <p>
+                        +91 98765 43210 |
+                        +91 93245 67338
+                    
+                    </p>
+                    <h6>
+                        Email
+                    </h6>
+                    <p>
+                        support@yuvalportal.com
+                    </p>
+                    
+
+
+                </div>
+
+                
+            
+            </div>
+
+        </div>
+
+        <p class="text-center small border-top pt-3 mt-4 mb-0">
+            © 2026 Yuval Portal All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+
+

@@ -1,0 +1,120 @@
+﻿@{
+    var profileImage = User.FindFirst("ProfileImage")?.Value;
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - LoginPage</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/LoginPage.styles.css" asp-append-version="true" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="d-flex">
+
+        <aside class="dashboard-sidebar d-flex flex-column">
+            <div class="p-4 flex-grow-1">
+
+                <h3 class="fw-bold mb-4">
+                    Yuval Portal
+                </h3>
+
+                <div class="text-center mb-4">
+
+                    @if (!string.IsNullOrEmpty(profileImage))
+                    {
+                        <img src="~/uploads/@profileImage"
+                             class="sidebar-avatar"
+                             alt="Profile Picture" />
+                    }
+                    else
+                    {
+                        <img src="~/images/default-user.avif"
+                             class="sidebar-avatar"
+                             alt="Default Profile Picture" />
+                    }
+
+                    <p class="mb-1 fw-semibold fs-6">
+                        @User.Identity?.Name
+                    </p>
+
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <span class="badge bg-danger rounded-pill">
+                            Admin
+                        </span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-success rounded-pill">
+                            User
+                        </span>
+                    }
+
+                </div>
+
+                <hr />
+
+                <a asp-action="Dashboard" class="nav-link mb-3">
+                    <i class="bi bi-house-door-fill me-2"></i>
+                    Dashboard
+                </a>
+
+                <a asp-action="User" class="nav-link mb-3">
+                    <i class="bi bi-people-fill me-2"></i>
+                    Users
+                </a>
+
+                <a asp-action="Profile" class="nav-link mb-3">
+                    <i class="bi bi-person-circle me-2"></i>
+                    Profile
+                </a>
+            
+            </div>
+                
+
+            <div class="px-4 pb-4">
+
+                <hr class="mb-3" />
+
+                <a asp-action="Logout" class="nav-link text-danger">
+                    <i class="bi bi-box-arrow-right me-2"></i>
+                    Logout
+                </a>
+
+            </div>
+
+        </aside>
+
+        <main class="dashboard-main">
+
+            @RenderBody()
+
+        </main>
+
+    </div>
+
+
+    
+
+    @* <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2026 - LoginPage - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer> *@
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,252 @@
+﻿<nav class="navbar navbar-expand-lg sticky-top bg-white">
+    <div class="container d-flex align-items-center">
+
+        <!-- Logo -->
+        <a class="navbar-brand" asp-action="HomePage">
+            <img src="~/images/logo.png"
+                 class="logo"
+                 alt="Yuval Portal Logo" />
+        </a>
+
+        <!-- Navigation -->
+        <ul class="navbar-nav flex-row ms-4">
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="HomePage">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="About">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="Services">Services</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link active" asp-action="Contact">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- Right Side -->
+        <div class="d-flex align-items-center ms-auto">
+
+            <a asp-action="Login"
+               class="nav-link">
+                Login
+            </a>
+
+            <a asp-action="Register"
+               class="btn btn-primary rounded-pill ms-3">
+                Sign Up
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+<section class="py-5 bg-light-subtle contact-section">
+    <div class="container d-flex align-items-center">
+        <div class="ps-lg-5 me-2">
+            <h1 class="display-4 fw-bolder mb-4">
+                Get in touch
+            </h1>
+            <div class="col-lg-8">
+                <p class="lead fw-medium">
+                    Ready to simplify your user management? 
+                    Fill out the form below and our team will get back to you within 24 hours to 
+                    answer your questions and help you get started with Yuval Portal.
+                </p>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-light contact-section">
+    <div class="d-flex align-items-center">
+        <div class="col-lg-6 px-lg-5">
+            <div class="contact-card px-lg-4 py-lg-4">
+                <h4 class="fw-bold pb-lg-3">
+                    Send us a message
+                </h4>
+                <form>
+                    <div class="form-group">
+                        <label class="mb-3">
+                            Name: 
+                        </label>
+                        <input class="form-control mb-3" />
+                        <label class="mb-3">
+                            Email:
+                        </label>
+                        <input class="form-control mb-3" />
+                        <label class="mb-3" >
+                            Subject:
+                        </label>
+                        <input class="form-control mb-3" />
+                        <label class="mb-3">
+                            Message:
+                        </label>
+                        <textarea class="form-control mb-4"></textarea>
+                        <input type="submit" class="btn-submit" />
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="col-lg-6 px-lg-5 contact-address">
+            <h4 class="fw-bold pb-lg-3">
+                Business information
+            </h4>
+            <div class="d-flex align-items-center">
+                <i class="bi bi-geo-alt-fill me-2"></i>
+                <h5 class="fw-bold text-nowrap mb-0 ps-lg-2">
+                    Address
+                </h5>
+            </div>
+                <p class="lead fw-medium contact-info px-4">
+                    3rd Floor, Orion Tech Hub<br />
+                    BKC, Mumbai 400051
+                </p>
+            <div class="d-flex align-items-center">
+                <i class="bi bi-telephone-fill me-2"></i>
+                <h5 class="fw-bold text-nowrap mb-0 ps-lg-2">
+                    Phone
+                </h5>
+            </div>
+                <p class="lead fw-medium contact-info px-4">
+                    +91 93234 24242
+                </p>
+            <div class="d-flex align-items-center">
+                <i class="bi bi-envelope-fill me-2"></i>
+                <h5 class="fw-bold text-nowrap mb-0 ps-lg-2">
+                    Email
+                </h5>
+            </div>
+            <p class="lead fw-medium contact-info px-4">
+                support@yuvalportal.com
+            </p>
+            <div class="d-flex align-items-center">
+                <i class="bi bi-clock-fill me-2"></i>
+                <h5 class="fw-bold text-nowrap mb-0 ps-lg-2">
+                    Business Hours
+                </h5>
+            </div>
+            <p class="lead fw-medium contact-info px-4">
+                Monday - Friday: 7:00 AM - 6:00 PM<br />
+                Saturday: 8:00 AM - 2:00 PM<br />
+                Sunday: Closed<br />
+            </p>
+        </div>
+    </div>
+</section>
+                
+<footer class="bg-dark text-white py-5 footer-all">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Left -->
+
+            
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                    <img src="~/images/logo.png"
+                         class="logo ms-3"
+                         alt="Footer Logo" />
+                    <div class="ms-3">
+
+                        <h4 class="mb-1">
+                            Yuval Portal
+                        </h4>
+
+                        <p class="mb-0 text-light">
+                            Never Disappoints
+                        </p>
+
+                    </div>
+                </div>
+
+
+
+                
+            </div>
+
+            <!-- Right -->
+
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="">
+
+                    <h5>Quick Links</h5><br />
+
+                    <ul class="list-unstyled mb-0">
+
+                        <li class="mb-2">
+                            <a asp-action="HomePage" class="text-white text-decoration-none">Home</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="About" class="text-white text-decoration-none">About</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="" class="text-white text-decoration-none">Services</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="HomePage" class="text-white text-decoration-none">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="d-flex flex-column">
+                    <h5>
+                        Contact us
+                    </h5><br />
+                    @* <h6>
+                        Address
+                    </h6>
+                    <p class="text-white fw-light" style="font-weight:100">
+                        3rd Floor, Orion Tech Hub<br/>
+                        BKC, Mumbai 400051<br/>
+                    </p> *@
+                    <h6>
+                        Phone
+                    </h6>
+                    <p>
+                        +91 98765 43210 |
+                        +91 93245 67338
+
+                    </p>
+                    <h6>
+                        Email
+                    </h6>
+                    <p>
+                        support@yuvalportal.com
+                    </p>
+
+                    
+
+                </div>
+
+                
+            
+            </div>
+
+        </div>
+
+        <p class="text-center small border-top pt-3 mt-4 mb-0">
+            © 2026 Yuval Portal All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+
+

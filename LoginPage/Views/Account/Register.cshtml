@@ -1,0 +1,111 @@
+﻿@model LoginPage.Models.Register
+<div class="form-container">
+<form asp-action="Register" method="post">
+    <div class="card auth-card card-large">
+            <img src="~/images/logo.png" class="logo" />
+            <h1>Create Account</h1>
+
+            <p class="subtitle">
+                Join us by creating your account
+            </p>
+    <div class="form-group">
+        <label asp-for="Name">
+            Name:
+        </label>
+        <input asp-for="Name" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    
+    <div class="form-group">
+        <label asp-for="Email">
+            Email ID:
+        </label>
+        <input asp-for="Email" type="email"/>
+            <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    
+    <div class="form-group">
+        <label asp-for="PhoneNo">
+            Phone Number:
+        </label>
+        <input asp-for="PhoneNo" />
+    </div>
+    <div class="form-group">
+        <label asp-for="DOB">
+            Date of Birth:
+        </label>
+        <input asp-for="DOB" type="date" />
+    </div>
+         <div class="form-group">
+                <label asp-for="Password">Password:</label>
+
+                <div class="password-wrapper">
+                    <input asp-for="Password"
+                           type="password"
+                           id="password"
+                           class="form-control" />
+
+                    <button type="button"
+                            class="password-toggle"
+                            onclick="togglePassword('password', this)">
+                        <i class="bi bi-eye-slash"></i>
+                    </button>
+                </div>
+
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfirmPassword">Confirm Password:</label>
+
+                <div class="password-wrapper">
+                    <input asp-for="ConfirmPassword"
+                           type="password"
+                           id="confirmPassword"
+                           class="form-control" />
+
+                    <button type="button"
+                            class="password-toggle"
+                            onclick="togglePassword('confirmPassword', this)">
+                        <i class="bi bi-eye-slash"></i>
+                    </button>
+                </div>
+
+                <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+            </div>
+
+    
+    <button type="submit" class="btn btn-primary">
+        Register
+    </button>
+</form>
+<br />
+<p>
+    Already have an account?
+    <a asp-action="Login">Login</a>
+</p>
+</div>
+</div>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial" />
+
+    
+    <script>
+
+        function togglePassword(inputId, button) {
+
+            const input = document.getElementById(inputId);
+            const icon = button.querySelector("i");
+
+            if (input.type === "password") {
+                input.type = "text";
+                icon.classList.replace("bi-eye-slash", "bi-eye");
+            } else {
+                input.type = "password";
+                icon.classList.replace("bi-eye", "bi-eye-slash");
+            }
+        }
+
+    </script>
+}

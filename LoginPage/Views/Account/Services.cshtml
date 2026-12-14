@@ -1,0 +1,304 @@
+﻿<nav class="navbar navbar-expand-lg sticky-top bg-white">
+    <div class="container d-flex align-items-center">
+
+        <!-- Logo -->
+        <a class="navbar-brand" asp-action="HomePage">
+            <img src="~/images/logo.png"
+                 class="logo"
+                 alt="Yuval Portal Logo" />
+        </a>
+
+        <!-- Navigation -->
+        <ul class="navbar-nav flex-row ms-4">
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="HomePage">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="About">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link active" asp-action="Services">Services</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-action="Contact">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- Right Side -->
+        <div class="d-flex align-items-center ms-auto">
+
+            <a asp-action="Login"
+               class="nav-link">
+                Login
+            </a>
+
+            <a asp-action="Register"
+               class="btn btn-primary rounded-pill ms-3">
+                Sign Up
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+<section class="py-5 bg-light-subtle about-section">
+    <div class="container d-flex align-items-center ">
+        <div class="ps-lg-5 me-lg-5">
+            <h1 class="display-4 fw-bolder mb-4">
+                Our Services
+            </h1>
+            <p class="lead fw-medium">
+                Empower your organization with secure, reliable, and user-friendly solutions designed to simplify user management and improve productivity.
+            </p>
+        </div>
+
+        @* <div class="col-lg-6">
+            <img src="~/images/about.avif"
+                 class="about-img"
+                 alt="About Image" />
+        </div> *@
+    </div>
+</section>
+
+<section class="py-5 bg-light services">
+    <div class="container">
+        <div class="row align-items-center ">
+            @* <h3 class="display-5 fw-bold text-center mb-5">
+                Our Services
+            </h3> *@
+            <div class="col-lg-6 ps-lg-5 pb-lg-5 pe-lg-5">
+                
+                    <i class="bi bi-people-fill"></i>
+                    <h4 class="">
+                        User Management
+                    </h4>
+                    <p>
+                        Easily create, update, organize, and manage user accounts through a centralized dashboard designed for efficiency and simplicity.
+                    </p>
+                    
+                
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-5 pe-lg-5">
+                <img src="~/images/user_management.jpg"
+                     class=""
+                     alt="User Management Img" />
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-5 pt-lg-5 pe-lg-5">
+                <img src="~/images/role_management3.png"
+                     class=""
+                     alt="Role Management Img" />
+            </div>
+
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                
+                    <i class="bi bi-person-lock"></i>
+                    <h4 class="">
+                        Role Management
+                    </h4>
+                    <p>
+                        Assign roles and permissions to control user access, ensuring every individual has the appropriate level of authorization.
+                    </p>
+
+                
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                <i class="bi bi-shield-check"></i>
+                <h4 class="">
+                    Secure Authentication
+                </h4>
+                <p>
+                    Protect user accounts with reliable authentication and secure access mechanisms that safeguard sensitive information.
+                </p>
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                <img src="~/images/secure_authentication-2.png"
+                     class=""
+                     alt="Secure Authentication Img" />
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                <img src="~/images/analytics.webp"
+                     class=""
+                     alt="Reports and Analytics Img" />
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                <i class="bi bi-bar-chart-line-fill"></i>
+                <h4 class="">
+                    Reports & Analytics
+                </h4>
+                <p>
+                    Monitor user activity and gain valuable insights through organized reports.
+                </p>
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                <i class="bi bi-lightning-charge-fill"></i>
+                <h4 class="">
+                    Fast Performance
+                </h4>
+                <p>
+                    Enjoy a responsive and optimized platform designed for speed and productivity.
+                </p>
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                <img src="~/images/fast_performance.webp"
+                     class=""
+                     alt="Fast Performance Img" />
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                <img src="~/images/cloud_ready2.png"
+                     class=""
+                     alt="Cloud Ready Img" />
+            </div>
+            <div class="col-lg-6 ps-lg-5 pb-lg-2 pt-lg-2 pe-lg-5">
+                <i class="bi bi-cloud-check-fill"></i>
+                <h4 class="">
+                    Cloud Ready
+                </h4>
+                <p>
+                    Access your portal from anywhere with a scalable solution built for modern organizations.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-primary services">
+    <div class="container">
+        <div class="row align-items-center">
+            <h1 class="text-center fw-bold mb-4 text-white">
+                Ready to Transform Your User Management?
+            </h1>
+            <h5 class="text-center pe-lg-5 ps-lg-5 pb-lg-5 fw-bold text-white">
+                Join organizations that trust Yuval Portal to simplify administration and enhance security.
+            </h5>
+            <div class="text-center ">
+                <a asp-action="Contact" class="btn btn-contact btn-light text-primary rounded-pill px-5 py-2 fw-semibold text-center">
+                    Contact Us
+                </a>
+
+            </div>
+         </div>   
+    </div>
+</section>
+
+<footer class="bg-dark text-white py-5 footer-all">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Left -->
+
+            
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                    <img src="~/images/logo.png"
+                         class="logo ms-3"
+                         alt="Footer Logo" />
+                    <div class="ms-3">
+
+                        <h4 class="mb-1">
+                            Yuval Portal
+                        </h4>
+
+                        <p class="mb-0 text-light">
+                            Never Disappoints
+                        </p>
+
+                    </div>
+                </div>
+
+
+
+                
+            </div>
+
+            <!-- Right -->
+
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="">
+
+                    <h5>Quick Links</h5><br />
+
+                    <ul class="list-unstyled mb-0">
+
+                        <li class="mb-2">
+                            <a asp-action="HomePage" class="text-white text-decoration-none">Home</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="About" class="text-white text-decoration-none">About</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="" class="text-white text-decoration-none">Services</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a asp-action="HomePage" class="text-white text-decoration-none">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+            <div class="col-lg-4 mt-4 mt-lg-0 d-flex align-items-center">
+                <div class="d-flex flex-column">
+                    <h5>
+                        Contact us
+                    </h5><br />
+                    @* <h6>
+                        Address
+                    </h6>
+                    <p class="text-white fw-light" style="font-weight:100">
+                        3rd Floor, Orion Tech Hub<br/>
+                        BKC, Mumbai 400051<br/>
+                    </p> *@
+                    <h6>
+                        Phone
+                    </h6>
+                    <p>
+                        +91 98765 43210 |
+                        +91 93245 67338
+
+                    </p>
+                    <h6>
+                        Email
+                    </h6>
+                    <p>
+                        support@yuvalportal.com
+                    </p>
+
+                    
+
+                </div>
+
+                
+            
+            </div>
+
+        </div>
+
+        <p class="text-center small border-top pt-3 mt-4 mb-0">
+            © 2026 Yuval Portal All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+            
+        
+            
+
+
+
+            
+
+
+
+

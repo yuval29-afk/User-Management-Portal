@@ -1,0 +1,204 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "_DashboardLayout";
+}
+
+<div class="container-fluid">
+
+    <!-- Header -->
+
+    <div class="dashboard-header mb-5">
+
+        <h1 class="display-5 fw-bold">
+            Welcome back, @User.Identity?.Name 👋
+        </h1>
+
+        <p class="text-muted">
+            Manage your portal from one central dashboard.
+        </p>
+
+    </div>
+
+    <!-- Dashboard Cards -->
+
+    <div class="row g-4">
+
+        <!-- Total Users -->
+
+        <div class="col-lg-6">
+
+            <div class="card h-100 dashboard-card">
+
+                <div class="card-body">
+
+                    <i class="bi bi-people-fill dashboard-icon"></i>
+
+                    <h3 class="fw-bold mt-3">
+                        Total Users
+                    </h3>
+
+                    <p class="text-muted">
+                        Registered users in the portal.
+                    </p>
+
+                    <h1 class="fw-bold">
+                        @ViewBag.TotalUsers
+                    </h1>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Profile -->
+
+        <div class="col-lg-6">
+
+            <div class="card h-100 dashboard-card">
+
+                <div class="card-body">
+
+                    <i class="bi bi-person-circle dashboard-icon"></i>
+
+                    <h3 class="fw-bold mt-3">
+                        My Profile
+                    </h3>
+
+                    <p class="text-muted">
+                        View and update your personal information.
+                    </p>
+
+                    <a asp-action="Profile"
+                       class="btn btn-primary rounded-pill dashboard-btn">
+
+                        Open
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Register -->
+
+        <div class="col-lg-6">
+
+            <div class="card h-100 dashboard-card">
+
+                <div class="card-body">
+
+                    <i class="bi bi-person-plus-fill dashboard-icon"></i>
+
+                    <h3 class="fw-bold mt-3">
+                        Add User
+                    </h3>
+
+                    <p class="text-muted">
+                        Register a new user in the system.
+                    </p>
+
+                    <a asp-action="Register"
+                       class="btn btn-success rounded-pill dashboard-btn">
+
+                        Register
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Users -->
+
+        <div class="col-lg-6">
+
+            <div class="card h-100 dashboard-card">
+
+                <div class="card-body">
+
+                    <i class="bi bi-table dashboard-icon"></i>
+
+                    <h3 class="fw-bold mt-3">
+                        Manage Users
+                    </h3>
+
+                    <p class="text-muted">
+                        Search, edit and manage users.
+                    </p>
+
+                    <a asp-action="User"
+                       class="btn btn-primary rounded-pill dashboard-btn">
+
+                        Open
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Recent Users -->
+
+    <div class="card dashboard-card mt-5">
+
+        <div class="card-body">
+
+            <h3 class="fw-bold mb-4">
+
+                Recent Users
+
+            </h3>
+
+            <div class="table-responsive">
+
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-light">
+
+                        <tr>
+
+                            <th>Name</th>
+
+                            <th>Email</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        @foreach (var user in ViewBag.RecentUsers)
+                        {
+                            <tr>
+
+                                <td class="fw-semibold">
+                                    @user.Name
+                                </td>
+
+                                <td>
+                                    @user.Email
+                                </td>
+
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

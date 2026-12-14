@@ -1,0 +1,73 @@
+﻿@model LoginPage.Models.Login
+
+<div class="card auth-card">
+	<img src="~/images/logo.png" class="logo" />
+	<h1>Welcome Back</h1>
+
+	<p class="subtitle">
+		Sign in to continue
+	</p>
+<form asp-action="Login" method="post">
+	<div class="form-group">
+		<label asp-for="Email">
+			Email ID:
+		</label>
+		<input asp-for="Email" />
+			
+			<span asp-validation-for="Email" class="text-danger"></span>
+	</div>
+	@* <br /> *@
+		<div class="form-group">
+			<label asp-for="Password">Password:</label>
+
+			<div class="password-wrapper">
+				<input asp-for="Password"
+					   type="password"
+					   id="password"
+					   class="form-control" />
+
+				<button type="button"
+						class="password-toggle"
+						onclick="togglePassword('password', this)">
+					<i class="bi bi-eye-slash"></i>
+				</button>
+			</div>
+
+			<span asp-validation-for="Password" class="text-danger"></span>
+		</div>
+		<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+	@* <br /> *@
+	<button type="submit" class="btn btn-primary btn-login">
+		Login
+	</button>
+	
+</form>
+<br />
+<p>
+	Don't have an account?
+	<a asp-action="Register">Register</a>
+</p>
+</div>
+@section Scripts
+{
+	<partial name="_ValidationScriptsPartial" />
+
+	<script>
+
+		function togglePassword(inputId, button) {
+
+			const input = document.getElementById(inputId);
+			const icon = button.querySelector("i");
+
+			if (input.type === "password") {
+				input.type = "text";
+				icon.classList.replace("bi-eye-slash", "bi-eye");
+			} else {
+				input.type = "password";
+				icon.classList.replace("bi-eye", "bi-eye-slash");
+			}
+		}
+
+	</script>
+}
+

@@ -1,0 +1,20 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+
+# NuGet
+*.nupkg
+
+# Secrets
+.env
+.env.*
+appsettings.Development.json
+
+# Uploaded files
+wwwroot/uploads/
