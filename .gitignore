@@ -18,3 +18,7 @@ appsettings.Development.json
 
 # Uploaded files
 wwwroot/uploads/
+
+**/wwwroot/uploads/
+
+LoginPage/wwwroot/uploads/
